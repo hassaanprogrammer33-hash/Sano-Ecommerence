@@ -1,6 +1,12 @@
-import React, { useRef } from "react";
+import React, { useContext, useRef } from "react";
+import { AppContent, useGlobal } from "../useContext/AppProvider";
 
 const RefBasic = () => {
+
+  const{type,setType} = useGlobal();
+  console.log(type);
+
+
   const heading = useRef();
   let colors = ["a", "b", "c", "d", "e", "f", 0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
 

@@ -15,6 +15,10 @@ import MultipleControlled from "./multipleControlledInputs/MultipleControlled";
 import RefBasic from "./Useref/RefBasic";
 import CustomInput from "./controlledInputs/CustomInput";
 import Secommerence from "./sanoEcommerence/Secommerence";
+import Reducer from "./UseReducer/Reducer";
+import ReducerTodo from "./UseReducer/ReducerTodo";
+
+import Drills from "./propsDrilling/Drills";
 
 const App = () => {
   return (
@@ -31,10 +35,13 @@ const App = () => {
       {/* <LoremGenerator/> */}
     
       {/* <Generator /> */}
-      <MultipleControlled/>
-      {/* <RefBasic/> */}
+      {/* <MultipleControlled/> */}
+      <RefBasic/>
       {/* <CustomInput/> */}
       {/* <Secommerence/> */}
+      {/* <Reducer/> */}
+      {/* <ReducerTodo/> */}
+       {/* <Drills/> */}
       <Toaster position="top-left" reverseOrder={false} />
     </div>
   );
