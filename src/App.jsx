@@ -36,9 +36,9 @@ const App = () => {
     
       {/* <Generator /> */}
       {/* <MultipleControlled/> */}
-      <RefBasic/>
+      {/* <RefBasic/> */}
       {/* <CustomInput/> */}
-      {/* <Secommerence/> */}
+      <Secommerence/>
       {/* <Reducer/> */}
       {/* <ReducerTodo/> */}
        {/* <Drills/> */}
